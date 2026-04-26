@@ -12,5 +12,5 @@ If you want to compile the code with the path and flags already set, simply use 
 
 You can also manually create the desired configurations for this if you want. Just create a "cppompiler.txt" file on your work directory. There, use the following syntax:
 
-PATH \[PATH\]
-FLAGS \[FLAGS\]
+1st Line: PATH \[PATH\]
+2nd Line: FLAGS \[FLAGS\]
